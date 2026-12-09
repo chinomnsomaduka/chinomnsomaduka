@@ -103,7 +103,7 @@ Commented this section out for personal future references
 - [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server)
 - [MySQL](https://www.mysql.com/)
 - [MongoDB](https://www.mongodb.com/)
-- NOSQL databases
+  
 ![SQL](https://code.visualstudio.com/assets/docs/languages/tsql/intellisense.gif)
 ![SQL](https://media.giphy.com/media/3o7bugWhds34OM5E9q/giphy.gif)
 
