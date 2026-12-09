@@ -94,9 +94,15 @@ Commented this section out for personal future references
 - [Apache Hive](https://hive.apache.org/)
 - [Apache Cassandra](https://cassandra.apache.org/)
 
-### :floppy_disk: Sever-side technologies
+### :computer: Open-Source Linux distribution
+- [Red Hat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
+
+### 🗄️: Sever-side technologies
 - [SQL](https://www.iso.org/standard/63555.html) 
 - [PostgresSQL](https://www.postgresql.org/)
+- [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server)
+- [MySQL](https://www.mysql.com/)
+- [MongoDB](https://www.mongodb.com/)
 - NOSQL databases
 ![SQL](https://code.visualstudio.com/assets/docs/languages/tsql/intellisense.gif)
 ![SQL](https://media.giphy.com/media/3o7bugWhds34OM5E9q/giphy.gif)
@@ -106,6 +112,8 @@ Commented this section out for personal future references
 
 ![Python](https://media1.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif)
 ![PySpark](https://databricks.com/wp-content/uploads/2018/12/PySpark-1024x164.png)
+
+- [Bash](https://www.gnu.org/software/bash/)
 
 - [R](https://cran.r-project.org/)
 ![R Studio](https://bookdown.org/chesterismay/rbasics/gifs/share_proj.gif)
