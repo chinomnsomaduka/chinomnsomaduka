@@ -114,6 +114,7 @@ Commented this section out for personal future references
 ![PySpark](https://databricks.com/wp-content/uploads/2018/12/PySpark-1024x164.png)
 
 - [Bash](https://www.gnu.org/software/bash/)
+- [YAML](https://yaml.org/)
 
 - [R](https://cran.r-project.org/)
 ![R Studio](https://bookdown.org/chesterismay/rbasics/gifs/share_proj.gif)
