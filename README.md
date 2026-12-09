@@ -137,6 +137,6 @@ Commented this section out for personal future references
 
 
 ## :family: Network
-:iphone: **Connect with me on [LinkedIn](https://www.linkedin.com/in/chinomnsomaduka/)!**
+:iphone: **Connect with me on [LinkedIn](https://www.linkedin.com/in/chinomnsodataengineer/)!**
 
 ![LinkedIn](https://media.giphy.com/media/47tmHfoHYrDXi/giphy.gif)
