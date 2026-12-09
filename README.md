@@ -129,6 +129,8 @@ Commented this section out for personal future references
 - Bachelors in Applied & Computational Mathematics
 
 ## :notebook: Certification
+- [SY0-701 CompTIA Security+ Certification](https://www.credly.com/earner/earned/badge/e2685c5a-729c-4a08-9927-73200182b23e)
+- [Certified Information Security Manager (CISM)](https://www.credly.com/earner/earned/badge/85fbecf6-a81a-4bdd-8845-e2bacef16e18)
 - [ISO/IEC 27001 Information Security Associate](https://www.skillfront.com/certifications/SkillFront-SFE0160e4e8b14b2-35069867946633.pdf)
 - [Certified Associate in Scrom Fundamentals (CASF)](https://www.skillfront.com/certifications/SkillFront-SFE005c521996a28-78053604487705.pdf)
 - [Certified Scrum Master (CSM)](https://www.scrum-institute.org/certifications/Scrum-Institute.org-SMACfd979283ef-91705715079326.pdf)
